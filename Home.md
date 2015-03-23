@@ -1,1 +1,3 @@
-Welcome to the vim-solstice wiki!
+Welcome to the Aurora vim colorscheme wiki!
+
+Check out the [[Screenshots]] page for some screenshots.
