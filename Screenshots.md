@@ -4,7 +4,7 @@
 
 * C (with search highlighting and colorcolumn):
 
-  ![C code with hlsearch and colorcolumn](http://i.imgur.com/I3SPRb5.png)
+  ![C code with hlsearch and colorcolumn](http://i.imgur.com/NbNGlye.png)
 
 * Python (in insert mode):
 
