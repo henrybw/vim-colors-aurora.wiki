@@ -10,6 +10,6 @@
 
   ![Python in insert mode](http://i.imgur.com/hxUX8nH.png)
 
-* Scheme:
+* Scheme (in visual line mode):
 
   ![Scheme in visual line mode](http://i.imgur.com/ykbm2lN.png)
