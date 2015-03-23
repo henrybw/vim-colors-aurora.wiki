@@ -2,9 +2,9 @@
 
   ![C](http://i.imgur.com/s4ZROsQ.png)
 
-* C (with search highlighting):
+* C (with search highlighting and colorcolumn):
 
-  ![C code with hlsearch](http://i.imgur.com/Cyx2wsC.png)
+  ![C code with hlsearch and colorcolumn](http://i.imgur.com/I3SPRb5.png)
 
 * Python (in insert mode):
 
