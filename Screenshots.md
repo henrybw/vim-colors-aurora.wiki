@@ -8,8 +8,8 @@
 
 * Python (in insert mode):
 
-  ![Python in insert mode](http://i.imgur.com/iIMPkBO.png)
+  ![Python in insert mode](http://i.imgur.com/hxUX8nH.png)
 
 * Scheme:
 
-  ![Scheme code](http://i.imgur.com/C05RBVU.png)
+  ![Scheme in visual line mode](http://i.imgur.com/ykbm2lN.png)
