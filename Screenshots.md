@@ -12,4 +12,4 @@
 
 * Scheme (in visual line mode):
 
-  ![Scheme in visual line mode](http://i.imgur.com/ftjW0hT.png)
+  ![Scheme in visual line mode](http://i.imgur.com/XWAXV17.png)
